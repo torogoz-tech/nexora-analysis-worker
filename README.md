@@ -1,6 +1,6 @@
 # Nexora Analysis Worker
 
-Version 0.4.0. This service claims repository sync and indexing jobs from PostgreSQL and analyzes pinned Git commits with the selected language profiles.
+Version 0.4.1. The shared runtime now uses the deduplicated query-line schema. This service claims repository sync and indexing jobs from PostgreSQL and analyzes pinned Git commits with the selected language profiles.
 
 RabbitMQ messages on the analysis queue are wake-ups only. The worker drains eligible database jobs before consuming messages and after broker reconnection. PostgreSQL leases coordinate replicas, and manual RabbitMQ acknowledgements happen after database work completes successfully.
 
