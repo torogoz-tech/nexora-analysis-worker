@@ -2084,8 +2084,8 @@ checksum = "650eef8c711430f1a879fdd01d4745a7deea475becfb90269c06775983bbf086"
 
 [[package]]
 name = "nexora-analysis-store"
-version = "0.4.0"
-source = "git+https://github.com/torogoz-tech/nexora-job-store.git?tag=nexora-job-store-v0.4.0-final#c37cd3e2600edaf5281b9a1b78d3526fdde5b9de"
+version = "0.4.1"
+source = "git+https://github.com/torogoz-tech/nexora-job-store.git?tag=nexora-job-store-v0.4.1-final#60961d80965d78e7e0f115c8cd976a529dcf6caa"
 dependencies = [
  "aes-gcm",
  "base64 0.22.1",
@@ -2093,11 +2093,11 @@ dependencies = [
  "hkdf",
  "jsonwebtoken",
  "nexora-core",
- "nexora-database-connections",
+ "nexora-database-connections 0.4.1",
  "nexora-git-policy",
  "nexora-language",
  "nexora-platform",
- "nexora-runtime",
+ "nexora-runtime 0.4.1",
  "nexora-source",
  "postgres",
  "serde",
@@ -2112,7 +2112,7 @@ dependencies = [
 
 [[package]]
 name = "nexora-analysis-worker"
-version = "0.4.0"
+version = "0.4.1"
 dependencies = [
  "base64 0.22.1",
  "clap",
@@ -2127,7 +2127,7 @@ dependencies = [
  "nexora-language",
  "nexora-platform",
  "nexora-platform-store",
- "nexora-runtime",
+ "nexora-runtime 0.4.1",
  "nexora-source",
  "postgres",
  "serde",
@@ -2170,9 +2170,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "nexora-database-connections"
+version = "0.4.1"
+source = "git+https://github.com/torogoz-tech/nexora-job-store.git?tag=nexora-job-store-v0.4.1-final#60961d80965d78e7e0f115c8cd976a529dcf6caa"
+dependencies = [
+ "nexora-core",
+ "postgres",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "nexora-git-policy"
-version = "0.4.0"
-source = "git+https://github.com/torogoz-tech/nexora-job-store.git?tag=nexora-job-store-v0.4.0-final#c37cd3e2600edaf5281b9a1b78d3526fdde5b9de"
+version = "0.4.1"
+source = "git+https://github.com/torogoz-tech/nexora-job-store.git?tag=nexora-job-store-v0.4.1-final#60961d80965d78e7e0f115c8cd976a529dcf6caa"
 dependencies = [
  "nexora-platform",
  "serde",
@@ -2216,13 +2227,13 @@ dependencies = [
 
 [[package]]
 name = "nexora-knowledge-store"
-version = "0.4.0"
-source = "git+https://github.com/torogoz-tech/nexora-job-store.git?tag=nexora-job-store-v0.4.0-final#c37cd3e2600edaf5281b9a1b78d3526fdde5b9de"
+version = "0.4.1"
+source = "git+https://github.com/torogoz-tech/nexora-job-store.git?tag=nexora-job-store-v0.4.1-final#60961d80965d78e7e0f115c8cd976a529dcf6caa"
 dependencies = [
  "aes-gcm",
  "getrandom 0.3.4",
  "hkdf",
- "nexora-database-connections",
+ "nexora-database-connections 0.4.1",
  "nexora-platform",
  "postgres",
  "serde",
@@ -2300,7 +2311,7 @@ dependencies = [
  "nexora-platform",
  "nexora-reasoning",
  "nexora-retrieval",
- "nexora-runtime",
+ "nexora-runtime 0.4.0",
  "nexora-source",
  "openidconnect",
  "passkey-auth",
@@ -2352,7 +2363,27 @@ dependencies = [
  "base64 0.22.1",
  "flate2",
  "nexora-core",
- "nexora-database-connections",
+ "nexora-database-connections 0.4.0",
+ "nexora-graph",
+ "nexora-indexer",
+ "nexora-storage",
+ "postgres",
+ "redis",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+ "ureq",
+]
+
+[[package]]
+name = "nexora-runtime"
+version = "0.4.1"
+source = "git+https://github.com/torogoz-tech/nexora-job-store.git?tag=nexora-job-store-v0.4.1-final#60961d80965d78e7e0f115c8cd976a529dcf6caa"
+dependencies = [
+ "base64 0.22.1",
+ "flate2",
+ "nexora-core",
+ "nexora-database-connections 0.4.1",
  "nexora-graph",
  "nexora-indexer",
  "nexora-storage",

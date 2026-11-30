@@ -1,6 +1,6 @@
 [package]
 name = "nexora-analysis-worker"
-version = "0.4.0"
+version = "0.4.1"
 edition = "2024"
 license = "MIT"
 
@@ -9,13 +9,13 @@ clap = { version = "4", features = ["derive"] }
 futures-lite = "2"
 lapin = { version = "4.12.3", default-features = false, features = ["rustls--ring", "tokio"] }
 getrandom = "0.3"
-nexora-analysis-store = { git = "https://github.com/torogoz-tech/nexora-job-store.git", tag = "nexora-job-store-v0.4.0-final" }
+nexora-analysis-store = { git = "https://github.com/torogoz-tech/nexora-job-store.git", tag = "nexora-job-store-v0.4.1-final" }
 nexora-core = { git = "https://github.com/torogoz-tech/nexora-platform-contracts.git", tag = "0.4.0-final" }
 nexora-indexer = { git = "https://github.com/torogoz-tech/nexora-analysis-engine.git", tag = "0.4.0-final" }
-nexora-knowledge-store = { git = "https://github.com/torogoz-tech/nexora-job-store.git", tag = "nexora-job-store-v0.4.0-final" }
+nexora-knowledge-store = { git = "https://github.com/torogoz-tech/nexora-job-store.git", tag = "nexora-job-store-v0.4.1-final" }
 nexora-language = { git = "https://github.com/torogoz-tech/nexora-analysis-engine.git", tag = "0.4.0-final" }
 nexora-platform = { git = "https://github.com/torogoz-tech/nexora-platform-contracts.git", tag = "0.4.0-final" }
-nexora-runtime = { git = "https://github.com/torogoz-tech/nexora-job-store.git", tag = "nexora-job-store-v0.4.0-final" }
+nexora-runtime = { git = "https://github.com/torogoz-tech/nexora-job-store.git", tag = "nexora-job-store-v0.4.1-final" }
 nexora-source = { git = "https://github.com/torogoz-tech/nexora-analysis-engine.git", tag = "0.4.0-final" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"

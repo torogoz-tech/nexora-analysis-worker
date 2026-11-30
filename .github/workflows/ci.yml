@@ -100,7 +100,7 @@ jobs:
       - run: cargo build --release --locked --bin nexora-analysis-worker
       - uses: actions/upload-artifact@65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08 # v4.6.0
         with:
-          name: nexora-analysis-worker-0.4.0
+          name: nexora-analysis-worker-0.4.1
           path: target/release/nexora-analysis-worker
           if-no-files-found: error
           retention-days: 7
@@ -115,7 +115,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
       - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
-          name: nexora-analysis-worker-0.4.0
+          name: nexora-analysis-worker-0.4.1
           path: image-context
       - run: chmod +x image-context/nexora-analysis-worker
       - name: Build runtime image
@@ -132,5 +132,5 @@ jobs:
         run: |
           test -n "$GHCR_TOKEN" || { echo "GHCR_TOKEN is not configured" >&2; exit 1; }
           echo "$GHCR_TOKEN" | docker login ghcr.io --username "${GITHUB_ACTOR}" --password-stdin
-          docker tag nexora-analysis-worker:ci "ghcr.io/${GITHUB_REPOSITORY}:0.4.0"
-          docker push "ghcr.io/${GITHUB_REPOSITORY}:0.4.0"
+          docker tag nexora-analysis-worker:ci "ghcr.io/${GITHUB_REPOSITORY}:0.4.1"
+          docker push "ghcr.io/${GITHUB_REPOSITORY}:0.4.1"
